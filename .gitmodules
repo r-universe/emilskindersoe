@@ -2,6 +2,3 @@
 	path = .registry
 	url = https://github.com/emilskindersoe/emilskindersoe.r-universe.dev
 	branch = HEAD
-[submodule "gcTMB"]
-	path = gcTMB
-	url = https://github.com/EmilSkindersoe/gcTMB
